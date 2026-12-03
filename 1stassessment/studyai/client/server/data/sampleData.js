@@ -83,12 +83,9 @@ function getOverdueTasks(tasks) {
 }
 
 console.log(getStudentSummary(student, tasks));
-
 console.log("\nPending Tasks:");
 console.log(getTasksByStatus(tasks, "pending"));
-
 console.log("\nCompleted Tasks:");
 console.log(getTasksByStatus(tasks, "completed"));
-
 console.log("\nOverdue Tasks:");
-console.log(overdueTasks);
+console.log(getOverdueTasks(tasks));
