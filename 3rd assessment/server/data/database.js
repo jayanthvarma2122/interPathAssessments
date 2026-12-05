@@ -168,7 +168,7 @@ function createDatabase(initialData = sampleData) {
     };
 
 
-    
+    // Returning functions so they can be used outside
     return {
         addTask,
         getTask,
